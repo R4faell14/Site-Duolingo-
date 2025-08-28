@@ -1,0 +1,146 @@
+/* Reset e estrutura básica */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body, html {
+  width: 100%;
+  height: 100%;
+  background-color: #ffffff;
+  font-family: 'Press Start 2P', cursive;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Simulação de uma tela de celular fixa */
+.phone {
+  width: 390px;
+  height: 844px;
+  background-color: #fff;
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.3);
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Container geral da página */
+.container2 {
+  padding: 20px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  height: 100%;
+}
+
+/* Topo com imagem de fundo atrás do título */
+.topo-com-imagem {
+  width: 100%;
+  height: 250px;
+  background-image: url('img/fundo.jpg'); /* Substitua pela imagem desejada */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  border-radius: 10px;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  padding: 10px;
+}
+
+/* Título por cima da imagem */
+.titulo2 {
+  background-color: rgba(255, 255, 255, 0.795);
+  padding: 10px;
+  border-radius: 15px;
+  font-size: 20px;
+  line-height: 1.4;
+  color: black;
+}
+
+/* Lista de botões */
+.botoes {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* Estilo base dos botões */
+.botao {
+  display: block;
+  text-align: center;
+  padding: 15px 10px;
+  border: 2px solid black;
+  border-radius: 5px;
+  font-size: 14px;
+  text-decoration: none;
+  color: black;
+  font-family: 'Press Start 2P', cursive;
+  transition: all 0.3s ease;
+}
+
+/* Estilos individuais por cor */
+.branco {
+  background-color: white;
+}
+
+.cinza2 {
+  background-color: #DDDDDD;
+}
+
+.cinza {
+  background-color: #444;
+  color: white;
+}
+
+.cinza3 {
+  background-color: #444;
+  color: white;
+}
+
+.cinzaescu{
+  background-color: #646060;
+  color: white;
+}
+
+.roxo {
+  background-color: #c4b6b6;
+}
+
+.preto {
+  background-color: black;
+  color: white;
+}
+
+/* Efeito de hover (opcional) */
+.botao:hover {
+  transform: scale(1.03);
+  opacity: 0.9;
+}
+
+/* Menu inferior com ícones */
+.menu-inferior {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 10px 0;
+  background-color: #f0f0f0;
+  border-top: 2px solid #000;
+  border-radius: 10px 10px 0 0;
+  margin-top: auto;
+}
+
+.menu-inferior img {
+  width: 40px;
+  height: 40px;
+}
+
+#icones :hover{
+  transform: scale(1.20 );
+  opacity: 0.9;
+}

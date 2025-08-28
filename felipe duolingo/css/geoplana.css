@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: #eee;
+  font-family: 'Press Start 2P', cursive;
+  color: #333;
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 10px;
+}
+
+main {
+  background-color: #ddd;
+  border-radius: 8px;
+  padding: 20px;
+  font-size: 10px;
+  line-height: 1.5em;
+  text-align: justify;
+  flex-grow: 1;
+  margin-bottom: 10px;
+}
+
+h1 {
+  font-size: 10px;
+  text-align: left;
+  margin-bottom: 15px;
+}
+
+.botoes {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.botoes button {
+  background-color: #ccc;
+  border: none;
+  border-radius: 8px;
+  width: 50px;
+  height: 40px;
+  font-size: 16px;
+  cursor: pointer;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.botoes button img {
+  width: 18px;
+  height: 18px;
+}
+
+#proximo {
+  font-size: 18px;
+  font-weight: bold;
+  background-color: #eee;
+}

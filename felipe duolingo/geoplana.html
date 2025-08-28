@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Geometria Plana - Próximo</title>
+  <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/geoplana.css" />
+</head>
+<body>
+  <main>
+    <h1>FÓRMULAS IMPORTANTES</h1>
+    <p>
+      Para calcular a área total de figuras compostas por retângulos, use a fórmula:<br /><br />
+      <strong>Área total = Área do retângulo 1 + Área do retângulo 2 + ...</strong><br /><br />
+      A área do retângulo é calculada por: <em>base × altura</em>.
+    </p>
+  </main>
+
+  <div class="botoes">
+    <button id="voltar" aria-label="Voltar">
+      <img src="img/icone-voltar.png" alt="Seta para esquerda" />
+    </button>
+    <button id="salvar" aria-label="Salvar">
+      <img src="img/icone-salvar.png" alt="Disquete" />
+    </button>
+    <button id="proximo" aria-label="Próximo">
+      →
+    </button>
+  </div>
+
+  <script>
+    document.getElementById('voltar').onclick = () => window.history.back();
+    // Aqui você pode definir o que o botão salvar deve fazer
+    document.getElementById('proximo').onclick = () => alert('Próxima página ainda não implementada');
+  </script>
+</body>
+</html>
